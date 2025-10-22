@@ -7,3 +7,7 @@
 ## Jonathan Rojas
 Topic: Archetype — docs/archetype.md
 Competitor: Gucci — docs/competitors/gucci.md
+
+### Bryan Sanchez
+- Topic: Persuasion — group_design/cialdini.md
+- Competitor: Dunkin — group_design/competitor1.md
